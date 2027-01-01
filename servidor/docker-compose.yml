@@ -1,0 +1,22 @@
+# Linear de la casa en servidor propio de Lucas (portable: se pierde Hostinger en junio 2027,
+# por eso todo vive en ./data y se reconstruye en cualquier VPS/mini-PC en minutos).
+services:
+  linear-casa:
+    build: .
+    container_name: linear-casa
+    restart: unless-stopped
+    environment:
+      PORT: "8765"
+      LINEAR_DATA: /data/linear.json
+      # LINEAR_USERS viene de .env (600, nunca en GitHub): nombre:rol:sha256(token);...
+    env_file: [.env]
+    volumes:
+      - ./data:/data
+    ports:
+      - "127.0.0.1:8765:8765"   # solo local: publicar tras Traefik/Caddy con HTTPS y autenticación
+    mem_limit: 256m
+    cpus: 0.5
+    pids_limit: 128
+    read_only: true
+    tmpfs: [/tmp]
+    security_opt: [no-new-privileges:true]
