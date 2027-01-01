@@ -3,8 +3,8 @@
 Fecha: 2027-01-01. Orden de Lucas Mateo Tabares Franco: superar Linear Business con versión propia mejorada, llevar metas del trabajo del próximo año y, como coordinador, toda la seccional Centrooriente.
 
 ## Denominador honesto
-- Recibidas en texto: 124 sugerencias (Muse 6: 32, Muse 7: 30, Muse 9: 30, Muse 10: 32).
-- Pendiente texto: Muse 8 declaró 36 (16 P0, 16 P1, 4 P2, paquete local SHA-256 c0df0c2efdfeb0e82bcdb3ef56062cc9ac764cf8978e4d09447a739f341baff1) pero la lista no llegó por la red; no se cuentan como recibidas hasta pegarlas.
+- Recibidas en texto: 160 sugerencias (Muse 6: 32, Muse 7: 30, Muse 8: 36, Muse 9: 30, Muse 10: 32).
+- Muse 8: 36 (16 P0, 16 P1, 4 P2), paquete SHA-256 c0df0c2efdfeb0e82bcdb3ef56062cc9ac764cf8978e4d09447a739f341baff1, texto en sugerencias/muse8.md. Aportes propios: dictamen FAIL enlazado, calibración verificadores, resultado desconocido no fracaso, detector silencios, hecho/relato/conjetura, compromiso campo dosis/condición verificadas, cadena artículo/libro/curso/video, inventario posición/descarte, bilingüe por par, catálogo fallos, investigación refutación.
 - Tras deduplicar solapamientos obvios quedan ~55 ideas únicas agrupadas abajo.
 
 ## Ideas únicas agrupadas
